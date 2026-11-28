@@ -1,3 +1,5 @@
+> Archiving this I switched to forgejo
+
 # extea
 
 A drop-in replacement for the Gitea CLI (`tea`) that adds project board (kanban) management. All standard tea commands work as-is, plus new `projects` and `columns` commands.
